@@ -1,5 +1,7 @@
 # NeuroNet
 
+MOVED TO [CODEBERG](https://codeberg.org/aichlou/NeuroNet)
+
 NeuroNet is a from-scratch neural network framework in C# (.NET 8), built for learning, experimentation & architectural exploration.
 This project is unfinished on purpose, because learning is the point.
 
